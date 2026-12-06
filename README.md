@@ -1,18 +1,18 @@
 <!-- Cabeçalho -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2B0F3A,45:C2185B,100:FF9E00&text=Erick%20Serpe&fontColor=FFFFFF&fontSize=60&fontAlignY=38&desc=Desenvolvedor%20%E2%80%A2%20Estudante%20de%20Sistemas%20para%20Internet&descAlignY=60&descSize=18&animation=twinkling" alt="Erick Serpe" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F172A,50:4F46E5,100:06B6D4&text=Erick%20Serpe&fontColor=FFFFFF&fontSize=60&fontAlignY=38&desc=Desenvolvedor%20%E2%80%A2%20Estudante%20de%20Sistemas%20para%20Internet&descAlignY=60&descSize=18&animation=fadeIn" alt="Erick Serpe" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/erickserpe">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=FF9E00&center=true&vCenter=true&width=600&lines=Backend+%E2%80%A2+APIs+%E2%80%A2+Bancos+de+dados;Apps+mobile+com+React+Native+%2B+Expo;Linux+no+dia+a+dia+%F0%9F%90%A7;Codando+entre+uma+fornada+e+outra+%F0%9F%A5%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=Backend+%E2%80%A2+APIs+%E2%80%A2+Bancos+de+dados;Apps+mobile+com+React+Native+%2B+Expo;Linux+no+dia+a+dia+%F0%9F%90%A7;Codando+entre+uma+fornada+e+outra+%F0%9F%A5%96" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/erickserpe"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:serpetabordaerickluan@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <img src="https://komarev.com/ghpvc/?username=erickserpe&color=C2185B&style=for-the-badge&label=visitas" alt="Visitas ao perfil" />
+  <img src="https://komarev.com/ghpvc/?username=erickserpe&color=4F46E5&style=for-the-badge&label=visitas" alt="Visitas ao perfil" />
 </p>
 
 ---
@@ -99,5 +99,5 @@ Sou **Erick Luan Serpe Taborda**. Gosto de construir backends bem estruturados, 
 
 <!-- Rodapé -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:FF9E00,55:C2185B,100:2B0F3A&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:06B6D4,50:4F46E5,100:0F172A&section=footer" alt="" width="100%" />
 </p>
